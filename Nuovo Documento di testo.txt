@@ -1,0 +1,20 @@
+# Vai nella cartella del progetto
+cd C:\percorso\alla\cartella\magazzino
+
+# Inizializza Git
+git init
+
+# Aggiungi tutti i file
+git add .
+
+# Primo commit
+git commit -m "prima versione magazzino"
+
+# Imposta il branch principale
+git branch -M main
+
+# Collega al repository remoto su GitHub
+git remote add origin https://github.com/davidevicidomini/magazzino.git
+
+# Invia tutto su GitHub
+git push -u origin main
